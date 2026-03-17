@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jain Community Welfare - Empowering Students</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fontsource Fonts -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/merriweather@5.0.18/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/index.css">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        jain: {
+                            50: '#fff7ed',
+                            100: '#ffedd5',
+                            200: '#fed7aa',
+                            300: '#fdba74',
+                            400: '#fb923c',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                            800: '#9a3412',
+                            900: '#7c2d12',
+                        },
+                        maroon: '#5e1e1e'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Merriweather', serif;
+        }
+        .hero-overlay {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(94, 30, 30, 0.7));
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center gap-2">
+                        <i class="fa-solid fa-om text-jain-600 text-3xl"></i>
+                        <span class="font-serif text-xl font-bold text-maroon tracking-wide">Jain<span class="text-jain-600">Seva</span>Trust</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-jain-600 font-medium transition">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-jain-600 font-medium transition">About Us</a>
+                    <a href="#students" class="text-gray-600 hover:text-jain-600 font-medium transition">Students</a>
+                    <a href="#volunteer" class="text-gray-600 hover:text-jain-600 font-medium transition">Volunteer</a>
+                    <a href="#donate" class="bg-jain-600 text-white px-5 py-2.5 rounded-full font-medium hover:bg-jain-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">Donate Now</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-jain-600 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-jain-600 hover:bg-gray-50">Home</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-jain-600 hover:bg-gray-50">About Us</a>
+                <a href="#students" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-jain-600 hover:bg-gray-50">Students</a>
+                <a href="#volunteer" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-jain-600 hover:bg-gray-50">Volunteer</a>
+                <a href="#donate" class="block px-3 py-2 mt-4 text-center rounded-md text-base font-medium bg-jain-600 text-white hover:bg-jain-700">Donate Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://image.qwenlm.ai/public_source/4cea5fb5-7dfa-4225-91b3-ed85e254ed12/1382e35c7-e2de-4006-a8ad-d26e73f0a1d0.png');">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <span class="inline-block py-1 px-3 rounded-full bg-jain-500/20 text-jain-100 border border-jain-400/30 text-sm font-semibold mb-6 backdrop-blur-sm">
+                Serving Humanity with Compassion
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                Lighting the Path for <br> <span class="text-jain-300">Needy Students</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto">
+                Guided by the Jain principles of charity and non-violence, we provide educational support to underprivileged students, helping them build a brighter future.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#donate" class="bg-jain-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-jain-700 transition shadow-lg hover:shadow-jain-500/30">
+                    Make a Donation
+                </a>
+                <a href="#students" class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-maroon mb-4">Our Mission & Values</h2>
+                <div class="w-20 h-1 bg-jain-500 mx-auto rounded"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 text-center">
+                    <div class="w-16 h-16 bg-jain-100 text-jain-600 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl">
+                        <i class="fa-solid fa-hands-holding-circle"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Charity (Daan)</h3>
+                    <p class="text-gray-600">We believe in the power of giving. Our community comes together to pool resources for those in need.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 text-center">
+                    <div class="w-16 h-16 bg-jain-100 text-jain-600 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Education</h3>
+                    <p class="text-gray-600">Education is the greatest gift. We sponsor tuition, books, and supplies for deserving students.</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 text-center">
+                    <div class="w-16 h-16 bg-jain-100 text-jain-600 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Community</h3>
+                    <p class="text-gray-600">Fostering a spirit of unity and support within the Jain community and society at large.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Students Section -->
+    <section id="students" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://image.qwenlm.ai/public_source/4cea5fb5-7dfa-4225-91b3-ed85e254ed12/1eae12662-2ea2-4843-a5fd-9b41851abcda.png" alt="Student Studying" class="rounded-2xl shadow-2xl w-full object-cover h-[400px]">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-maroon mb-6">Supporting Future Leaders</h2>
+                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                        Every year, hundreds of bright students are unable to pursue their dreams due to financial constraints. Our scholarship program bridges this gap.
+                    </p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check text-jain-600 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Full tuition coverage for meritorious students</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check text-jain-600 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Provision of books, laptops, and study materials</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check text-jain-600 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Mentorship from community professionals</span>
+                        </li>
+                    </ul>
+                    <button class="text-jain-600 font-bold hover:text-jain-700 flex items-center group">
+                        Apply for Scholarship <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Section -->
+    <section id="volunteer" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-maroon mb-6">Join Our Team of Helpers</h2>
+            <p class="text-gray-600 mb-10 max-w-2xl mx-auto text-lg">
+                We are always looking for dedicated volunteers to help organize events, tutor students, or manage logistics. Your time is as valuable as your donation.
+            </p>
+            
+            <div class="grid sm:grid-cols-2 gap-6 mb-10">
+                <div class="border border-gray-200 p-6 rounded-xl hover:border-jain-300 transition cursor-pointer">
+                    <i class="fa-solid fa-chalkboard-user text-4xl text-jain-500 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Tutoring</h4>
+                    <p class="text-gray-500">Help students with their studies.</p>
+                </div>
+                <div class="border border-gray-200 p-6 rounded-xl hover:border-jain-300 transition cursor-pointer">
+                    <i class="fa-solid fa-calendar-check text-4xl text-jain-500 mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Event Management</h4>
+                    <p class="text-gray-500">Organize fundraising events.</p>
+                </div>
+            </div>
+
+            <button class="bg-maroon text-white px-8 py-3 rounded-full font-bold hover:bg-gray-800 transition shadow-lg">
+                Become a Volunteer
+            </button>
+        </div>
+    </section>
+
+    <!-- Donate Section -->
+    <section id="donate" class="py-20 bg-jain-50 relative overflow-hidden">
+        <!-- Decorative background element -->
+        <div class="absolute top-0 right-0 -mt-20 -mr-20 w-80 h-80 bg-jain-200 rounded-full opacity-20 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -mb-20 -ml-20 w-80 h-80 bg-jain-300 rounded-full opacity-20 blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <img src="https://image.qwenlm.ai/public_source/4cea5fb5-7dfa-4225-91b3-ed85e254ed12/1788d74ff-26bf-42fa-84ec-dd913ba18116.png" alt="Donation" class="rounded-2xl shadow-2xl w-full object-cover h-[450px]">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-maroon mb-4">Your Contribution Matters</h2>
+                    <p class="text-gray-600 mb-8 text-lg">
+                        Your generous donation directly impacts the life of a student. Even a small amount can buy books or pay for a month of tuition.
+                    </p>
+                    
+                    <div class="bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
+                        <h3 class="text-xl font-bold text-gray-800 mb-6">Select Donation Amount</h3>
+                        <div class="grid grid-cols-3 gap-4 mb-6">
+                            <button class="donation-btn border-2 border-jain-100 rounded-lg py-3 font-bold text-gray-600 hover:border-jain-500 hover:text-jain-600 transition focus:bg-jain-50 focus:border-jain-500 focus:text-jain-600">₹500</button>
+                            <button class="donation-btn border-2 border-jain-500 bg-jain-50 rounded-lg py-3 font-bold text-jain-600 transition focus:bg-jain-50 focus:border-jain-500 focus:text-jain-600">₹1,000</button>
+                            <button class="donation-btn border-2 border-jain-100 rounded-lg py-3 font-bold text-gray-600 hover:border-jain-500 hover:text-jain-600 transition focus:bg-jain-50 focus:border-jain-500 focus:text-jain-600">₹5,000</button>
+                        </div>
+                        <div class="mb-6">
+                            <input type="number" placeholder="Custom Amount (₹)" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-jain-500 focus:border-transparent">
+                        </div>
+                        <button class="w-full bg-jain-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-jain-700 transition shadow-md">
+                            Proceed to Donate
+                        </button>
+                        <p class="text-xs text-gray-400 mt-4 text-center">Secure payment processed via SSL encryption.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-maroon text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-4">
+                        <i class="fa-solid fa-om text-jain-400 text-2xl"></i>
+                        <span class="font-serif text-xl font-bold tracking-wide">Jain<span class="text-jain-400">Seva</span>Trust</span>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Dedicated to uplifting society through education and charity, rooted in the timeless values of Jainism.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-jain-200">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#students" class="hover:text-white transition">Scholarships</a></li>
+                        <li><a href="#donate" class="hover:text-white transition">Donate</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-jain-200">Contact Us</h4>
+                    <ul class="space-y-3 text-gray-300 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-jain-400"></i>
+                            <span>123 Community Center Rd,<br>Jain Temple Complex, City, State</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-jain-400"></i>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-jain-400"></i>
+                            <span>help@jainsevatrust.org</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4 text-jain-200">Newsletter</h4>
+                    <p class="text-gray-300 text-sm mb-4">Subscribe to get updates on our events.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Email" class="px-4 py-2 rounded-l-md text-gray-800 w-full focus:outline-none">
+                        <button class="bg-jain-600 px-4 py-2 rounded-r-md hover:bg-jain-700 transition">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-400 text-sm">© 2023 Jain Seva Trust. All rights reserved.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Donation Button Selection Logic
+        const donationBtns = document.querySelectorAll('.donation-btn');
+        donationBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active styles from all
+                donationBtns.forEach(b => {
+                    b.classList.remove('border-jain-500', 'bg-jain-50', 'text-jain-600');
+                    b.classList.add('border-jain-100', 'text-gray-600');
+                });
+                // Add active styles to clicked
+                btn.classList.remove('border-jain-100', 'text-gray-600');
+                btn.classList.add('border-jain-500', 'bg-jain-50', 'text-jain-600');
+            });
+        });
+    </script>
+</body>
+</html>
+
